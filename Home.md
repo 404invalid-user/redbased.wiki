@@ -5,6 +5,8 @@ interact with your redis database as if you were using a package such as mongoos
 
 please make sure to read [Getting Started](https://github.com/404invalid-user/redbased/wiki/Getting-Started).
 
+the documentation is still a work in progress please see [API References](https://github.com/404invalid-user/redbased/wiki/API-References)
+
 ## Starter Example
 
 ```js
