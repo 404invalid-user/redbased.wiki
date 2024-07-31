@@ -1,5 +1,3 @@
-# Schemas
-
 ## pluralisation
 all schemas are pluralised when added to the database for example you create a schema called "User" it will show up in the database as "Users"
 
