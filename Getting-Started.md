@@ -84,4 +84,4 @@ async function main() {
 ## Logging
 
 
-
+next take a look at [Schemas](https://github.com/404invalid-user/redbased/wiki/Schemas)
