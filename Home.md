@@ -3,7 +3,7 @@
 
 interact with your redis database as if you were using a package such as mongoose, redbased adds schemas and ease of use functions.
 
-please make sure to read Getting Started.
+please make sure to read [Getting Started](https://github.com/404invalid-user/redbased/wiki/Getting-Started).
 
 ## Starter Example
 
