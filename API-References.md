@@ -230,6 +230,29 @@ return: Promise<documentInstances: Object[]>
 
 <br>
 
+## `<RedBased>.schema.<SchemaInstance>.findAndDelete(<filterObject: Document>)`
+
+allows you to find and delete documents that matches the filter.
+
+#### parameters
+
+| parameter    |  type   | function |
+| ------------ | ------- | -------- |
+| filterObject | Object  | returns documents that contain the same value for the keys provides.                                                      |
+
+#### Example
+
+```js
+//...
+
+const deletedUserCount = await db.schemas["User"].findAndDelete({ age: 22 });
+console.log(deletedUserCount) // the number of users whos age was 22
+```
+
+return: Promise\<number\>
+
+<br>
+
 ## `<RedBased>.schema.<SchemaInstance>.size(<filterObject: Document | null>)`
 
 get how many documents that are in a schema 
